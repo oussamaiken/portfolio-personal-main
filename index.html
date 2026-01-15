@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oussama Iken | Responsive Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+<!-- ================= BACKGROUND & PARALLAX ================= -->
+<div class="bg">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="noise"></div>
+</div>
+
+<div class="parallax">
+  <div class="layer layer--grid" data-parallax="0.15"></div>
+  <div class="layer layer--stars" data-parallax="0.35"></div>
+  <div class="layer layer--glow" data-parallax="0.55"></div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="topbar" id="topbar">
+  <div class="container topbar__inner">
+    <a href="#home" class="brand">
+      <span class="brand__dot"></span>
+      <span class="brand__text">Oussama</span>
+    </a>
+
+    <nav class="nav">
+      <button class="nav__toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav__menu" id="navMenu">
+        <a href="#home" class="nav__link">Home</a>
+        <a href="#portfolio" class="nav__link">Portfolio</a>
+        <a href="#academics" class="nav__link">Academics</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#favourites" class="nav__link">Favourites</a>
+        <a href="#contact" class="nav__link">Contact</a>
+
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="section hero">
+  <div class="container hero__grid">
+
+    <div class="hero__text reveal">
+      <p class="kicker">Responsive Web Design Project</p>
+      <h1>
+        Hi, I’m <span class="gradient-text">Oussama Iken</span><br>
+        AI Student & Web Developer
+      </h1>
+
+      <p class="lead">
+        I am a Master’s student in Artificial Intelligence with a strong interest in
+        web development, machine learning, and building modern, responsive digital experiences.
+      </p>
+
+      <div class="hero__cta">
+        <a href="#portfolio" class="btn btn--primary">View My Projects</a>
+        <a href="#academics" class="btn btn--ghost">Academic Journey</a>
+      </div>
+    </div>
+
+    <div class="hero__card card reveal">
+      <img src="assets/img/profile.jpg" alt="Profile" style="width:100%; border-radius:12px;">
+      <div class="divider"></div>
+      <p class="card__text">
+        Passionate about technology, learning, and turning ideas into real applications.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PORTFOLIO ================= -->
+<section id="portfolio" class="section">
+  <div class="container">
+    <div class="sectionHead reveal">
+      <h2>Past Coding Projects</h2>
+      <p>Some of the projects and experiments I have worked on during my studies.</p>
+    </div>
+
+    <div class="grid projects">
+
+      <article class="card project reveal">
+        <img src="assets/img/project1.jpeg" alt="Emotion Detection" style="width:100%; border-radius:12px;">
+        <h3>Emotion Detection from Text</h3>
+        <p>
+          A machine learning project focused on detecting human emotions from text
+          using NLP techniques and deep learning models.
+        </p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">NLP</span>
+          <span class="tag">Deep Learning</span>
+        </div>
+      </article>
+
+      <article class="card project reveal">
+        <img src="assets/img/project2.avif" alt="Smart Agriculture" style="width:100%; border-radius:12px;">
+        <h3>Smart Agriculture System</h3>
+        <p>
+          An AI + IoT project using sensors and image analysis to monitor plant health
+          and environmental conditions in real time.
+        </p>
+        <div class="tags">
+          <span class="tag">AI</span>
+          <span class="tag">IoT</span>
+          <span class="tag">Raspberry Pi</span>
+        </div>
+      </article>
+
+      <article class="card project reveal">
+        <img src="assets/img/project.png" alt="Responsive Website" style="width:100%; border-radius:12px;">
+        <h3>Responsive Portfolio Website</h3>
+        <p>
+          A fully responsive website built using HTML, CSS, and JavaScript,
+          focusing on layout, animations, and user experience.
+        </p>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= ACADEMICS ================= -->
+<section id="academics" class="section section--soft">
+  <div class="container">
+    <div class="sectionHead reveal">
+      <h2>Academic Story</h2>
+      <p>My educational background and university experience.</p>
+    </div>
+
+    <div class="grid twoCols">
+
+      <div class="card reveal">
+        <h3>Bachelor & Master Studies</h3>
+        <p>
+          I completed my Bachelor’s degree in Computer Systems, where I built
+          a strong foundation in programming, algorithms, and mathematics.
+        </p>
+        <p>
+          Currently, I am pursuing a Master’s degree in Artificial Intelligence
+          at Eötvös Loránd University (ELTE) in Budapest.
+        </p>
+      </div>
+
+      <div class="card reveal">
+        <h3>University Experience</h3>
+        <ul class="timeline">
+          <li>
+            <div class="dot"></div>
+            <div>
+              <strong>Bachelor Degree</strong>
+              <p>Programming fundamentals, databases, systems.</p>
+            </div>
+          </li>
+          <li>
+            <div class="dot"></div>
+            <div>
+              <strong>MSc in AI</strong>
+              <p>Machine learning, computer vision, reinforcement learning.</p>
+            </div>
+          </li>
+          <li>
+            <div class="dot"></div>
+            <div>
+              <strong>Projects & Research</strong>
+              <p>Hands-on AI projects and academic research work.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="academics" class="section section--soft">
+  <div class="container">
+    <div class="sectionHead reveal">
+      <h2>Academic Journey</h2>
+      <p>My education, university experience, and academic growth.</p>
+    </div>
+
+    <div class="grid twoCols">
+
+      <!-- University Image -->
+      <div class="card reveal">
+        <img 
+          src="assets/img/univ.jpg" 
+          alt="Eötvös Loránd University - ELTE Budapest"
+          style="width:100%; border-radius:14px;"
+        >
+        <p style="margin-top:12px; color:var(--muted); text-align:center;">
+          Eötvös Loránd University (ELTE), Budapest
+        </p>
+      </div>
+
+      <!-- Academic Text -->
+      <div class="card reveal">
+        <h3>My Academic Story</h3>
+        <p>
+          I completed my Bachelor’s degree in Computer Systems, where I gained
+          a solid background in programming, algorithms, and mathematical foundations.
+        </p>
+        <p>
+          Currently, I am pursuing a Master’s degree in Artificial Intelligence at
+          <strong>Eötvös Loránd University (ELTE)</strong> in Budapest.
+          My studies focus on machine learning, computer vision, and intelligent systems.
+        </p>
+        <p>
+          Through my university experience, I have developed strong analytical thinking,
+          problem-solving abilities, and hands-on experience by working on academic
+          projects and research-oriented tasks.
+        </p>
+
+        <!-- Academic Highlights -->
+        <div class="tags" style="margin-top:12px;">
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Artificial Intelligence</span>
+          <span class="tag">Python</span>
+          <span class="tag">Research</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="sectionHead reveal">
+      <h2>What I Do</h2>
+      <p>My main areas of interest and skills.</p>
+    </div>
+
+    <div class="grid threeCols">
+      <div class="card service reveal">
+        <h3>Web Development</h3>
+        <p>Designing modern, responsive websites with clean UI.</p>
+      </div>
+      <div class="card service reveal">
+        <h3>Machine Learning</h3>
+        <p>Building and testing ML models for real-world problems.</p>
+      </div>
+      <div class="card service reveal">
+        <h3>UI & Animation</h3>
+        <p>Creating smooth animations and interactive interfaces.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAVOURITES ================= -->
+<section id="favourites" class="section section--dark">
+  <div class="container">
+    <div class="sectionHead reveal">
+      <h2>My Favourites</h2>
+      <p>Things I enjoy outside of coding.</p>
+    </div>
+
+    <div class="grid favs">
+
+      <div class="flip reveal">
+        <div class="flip__inner">
+          <div class="flip__front card">
+            <img src="assets/img/food.jpg" alt="Food" style="width:80%;">
+            <h3>Food</h3>
+          </div>
+          <div class="flip__back card">
+            <p>Pizza, couscous, pasta, and street food.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip reveal">
+        <div class="flip__inner">
+          <div class="flip__front card">
+            <img src="assets/img/sports.jpg" alt="Sports" style="width:80%;">
+            <h3>Sports</h3>
+          </div>
+          <div class="flip__back card">
+            <p>Football, gym workouts, and staying active.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip reveal">
+        <div class="flip__inner">
+          <div class="flip__front card">
+            <img src="assets/img/travel.jpg" alt="Travel" style="width:80%;">
+            <h3>Travel</h3>
+          </div>
+          <div class="flip__back card">
+            <p>Exploring new cities and cultures.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip reveal">
+        <div class="flip__inner">
+          <div class="flip__front card">
+            <img src="assets/img/musics.jpg" alt="Music" style="width:80%;">
+            <h3>Music</h3>
+          </div>
+          <div class="flip__back card">
+            <p>Chill, lo-fi, and Algerian classics.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+ 
+
+  <section id="contact" class="section section--soft">
+  <div class="container">
+
+    <div class="sectionHead reveal">
+      <h2>Contact Me</h2>
+      <p>If you want to get in touch, feel free to send me a message.</p>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input 
+          type="text" 
+          id="name" 
+          name="name" 
+          placeholder="Enter your name"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email">Your Email</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="Enter your email"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea 
+          id="message" 
+          name="message" 
+          rows="5"
+          placeholder="Write your message here..."
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--primary">
+        Send Email
+      </button>
+
+    </form>
+
+  </div>
+</section>
+ <div class="container footer__inner">
+    <p>© <span id="year"></span> Oussama Iken — Responsive Web Design Project</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
